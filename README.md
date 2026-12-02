@@ -1,16 +1,20 @@
-## Hi there 👋
 
-<!--
-**priyadharshnisukumar/priyadharshnisukumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Priyadharshni%20Sukumar&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Python%20%7C%20AI%2FML&descAlignY=58&descSize=16" width="100%" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2>Hi there! 👋</h2>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Python+Developer;Exploring+Artificial+Intelligence;Building+Practical+Software+Solutions" />
+
+<br/>
+
+<a href="https://github.com/priyadharshnisukumar">
+  <img src="https://komarev.com/ghpvc/?username=priyadharshnisukumar&label=PROFILE+VIEWS&color=0e75b6&style=flat-square" />
+</a>
+
+<a href="https://github.com/priyadharshnisukumar?tab=followers">
+  <img src="https://img.shields.io/github/followers/priyadharshnisukumar?label=Followers&style=flat-square&color=blue" />
+</a>
+
+</div>
