@@ -5,7 +5,7 @@
 
 <h2>Hi there! 👋</h2>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Python+Developer;Exploring+Artificial+Intelligence;Building+Practical+Software+Solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Exploring+Artificial+Intelligence;Building+Practical+Software+Solutions" />
 
 <br/>
 
